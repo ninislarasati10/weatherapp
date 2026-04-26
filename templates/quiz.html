@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Score: {{ score }}</h2>
+<h3>{{ q.q }}</h3>
+<form method="post">
+{% for opt in q.options %}
+<input type="radio" name="answer" value="{{ opt }}"> {{ opt }}<br>
+{% endfor %}
+<input type="hidden" name="correct" value="{{ q.answer }}">
+<button type="submit">Jawab</button>
+</form>
+{% endblock %}

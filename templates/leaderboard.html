@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Leaderboard</h2>
+<table border="1">
+<tr><th>Nama</th><th>Score</th></tr>
+{% for u in users %}
+<tr><td>{{ u.nickname }}</td><td>{{ u.score }}</td></tr>
+{% endfor %}
+</table>
+{% endblock %}
